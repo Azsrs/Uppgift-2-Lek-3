@@ -1,0 +1,18 @@
+h1{
+    text-align: right;
+    background-color: aqua;
+    color: blue;
+}
+body {
+    background-image: url(photos/moorish-pattern_644416-582.jpg);
+}
+ul{
+    background-color: darkblue;
+    color: orange;
+}
+a:link{
+    color: orange;
+}
+a:visited{
+    color: orange;
+}
